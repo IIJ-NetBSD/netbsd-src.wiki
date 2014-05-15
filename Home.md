@@ -1,4 +1,4 @@
-# Welcome to the netbsd-src wiki!# 
+# Welcome to the netbsd-src wiki!
 
 
 ## netbsd-src/
