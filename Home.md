@@ -1,3 +1,5 @@
+[Japanese | English]
+
 # Welcome to the netbsd-src wiki!
 
 
