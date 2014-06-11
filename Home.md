@@ -1,4 +1,4 @@
-[Japanese | English]
+[[Japanese](https://github.com/IIJ-NetBSD/netbsd-src/wiki/HOME_jp) | English]
 
 # Welcome to the netbsd-src wiki!
 
