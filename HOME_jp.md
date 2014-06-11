@@ -8,4 +8,4 @@ NetBSD の cvs リポジトリから数日に一度のペースで同期して�
 （極力努力しますが、ツールの不備によりcommit履歴が巻き戻る可能性があります。ご了承ください）
 
 ### branchについて
-branchは現状netbsd-3、netbsd-6、rmind-smpnetを同期しています。同期のタイミングは不定期です。
+branchは現状 maintrunk、netbsd-3、netbsd-6、rmind-smpnetを同期しています。同期のタイミングは不定期です。
