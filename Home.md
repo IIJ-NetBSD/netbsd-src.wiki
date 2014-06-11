@@ -12,7 +12,7 @@ this synchronizing tool.
 
 ### About branches.
 
-Currently, this system tracks netbsd-3, netbsd-6 and rmind-smpnet.
+Currently, this system tracks maintrunk, netbsd-3, netbsd-6 and rmind-smpnet.
 
 # Projects
 
