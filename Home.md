@@ -4,8 +4,13 @@
 
 
 ## netbsd-src/
-www.netbsd.org のリポジトリから数日に一度のペースで同期しています。現在同期ツールのテストも兼ねているためexperimentalです。
-（極力努力しますが、ツールの不備によりcommit履歴が巻き戻る可能性があります。ご了承ください）
+This project is synchronizing with cvs.netbsd.org every few days.
+Currently, this service is under experimental because we are testing
+this synchronizing tool.
+(We try to keep this synchronization as stable as we can. I'm sorry if the history is rollbacked.)
 
-### branchについて
-branchは現状netbsd-3、netbsd-6、rmind-smpnetを同期しています。同期のタイミングは不定期です。
+
+### About branches.
+
+Currently, this system tracks netbsd-3, netbsd-6 and rmind-smpnet.
+
