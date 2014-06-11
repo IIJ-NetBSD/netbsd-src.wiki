@@ -14,3 +14,6 @@ this synchronizing tool.
 
 Currently, this system tracks netbsd-3, netbsd-6 and rmind-smpnet.
 
+# Projects
+
+## smpnet
