@@ -4,7 +4,7 @@
 
 
 ## netbsd-src/
-This project is synchronizing with cvs.netbsd.org every few days.
+This project is synchronizing with NetBSD's cvs server every few days.
 Currently, this service is under experimental because we are testing
 this synchronizing tool.
 (We try to keep this synchronization as stable as we can. I'm sorry if the history is rollbacked.)
