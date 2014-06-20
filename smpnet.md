@@ -8,3 +8,11 @@
 | ifnet      |ozkai-r & ??? | ongoing | Make if_snd MPSAFE |
 
 # MSI and MSI-X
+| Component  | Responsible  | Status  |Detail |
+|:-----------|:-------------|:-------:|:------|
+| amd64 MD MSI |k-nakahara & ??? | ongoing | amd64 MD code to support MSI |
+| trial MSI API |k-nakahara & ??? | ongoing | trial MSI API for device drivers (for operation check) |
+| MI MSI API  |dyoung? | reviewing draft? | formal MSI API for device drivers |
+| amd64 MD MSI-X |k-nakahara & ??? | ongoing | amd64 MD code to support MSI-X |
+| trial MSI-X API  |k-nakahara & ??? | ongoing | trial MSI-X API for device drivers (for operation check) |
+| MI MSI-X API  |dyoung? | reviewing draft? | formal MSI-X API for device drivers |
