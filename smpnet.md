@@ -1,11 +1,21 @@
 # L2 and NICs
+## Summary
+| Component       | Responsible      | Design status   | Implementation status | Reveiw status    |
+|:----------------|:-----------------|:----------------|:---------------------:|:-----------------|
+| if_bridge       | ozaki-r & ???    | ongoing         | ongoing               |                  |
+| if_vioif        | ozaki-r & ???    | ongoing         | ongoing               |                  |
+| if_wm           | ozaki-r & ???    | ongoing         | ongoing               |                  |
+| ifnet           | ozkai-r & ???    | ongoing         | ongoing               |                  |
 
-| Component  | Responsible  | Status  |Detail |
-|:-----------|:-------------|:-------:|:------|
-| if_bridge  |ozaki-r & ??? | ongoing | Make bridge_forward softint MPSAFE |
-| if_vioif   |ozaki-r & ??? | ongoing | Get rid of KERNEL_LOCK of hw intr  |
-| if_wm      |ozaki-r & ??? | ongoing | Get rid of KERNEL_LOCK of hw intr  |
-| ifnet      |ozkai-r & ??? | ongoing | Make if_snd MPSAFE |
+## Detail
+* if_bridge
+ * Make bridge_forward softint MPSAFE
+* if_vioif
+ * Get rid of KERNEL_LOCK of hw intr
+* if_wm
+ * Get rid of KERNEL_LOCK of hw intr
+* ifnet
+ * Make if_snd MPSAFE
 
 # MSI and MSI-X
 ## Summary
@@ -17,6 +27,7 @@
 | amd64 MD MSI-X  | k-nakahara & ??? | ongoing         | ongoing               |                  |
 | trial MSI-X API | k-nakahara & ??? | ongoing         | ongoing               |                  |
 | MI MSI-X API    | dyoung?          | reviewing draft?| -                     | -                |
+
 ## Detail
 * amd64 MD MSI
  * amd64 MD code to support MSI
