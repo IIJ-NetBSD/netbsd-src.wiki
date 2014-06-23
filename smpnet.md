@@ -8,7 +8,7 @@
 | ifnet      |ozkai-r & ??? | ongoing | Make if_snd MPSAFE |
 
 # MSI and MSI-X
-## Chart
+## Summary
 | Component       | Responsible      | Design status   | Implementation status | Reveiw status    |
 |:----------------|:-----------------|:----------------|:---------------------:|:-----------------|
 | amd64 MD MSI    | k-nakahara & ??? | ongoing         | ongoing               |                  |
