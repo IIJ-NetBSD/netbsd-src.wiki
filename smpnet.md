@@ -1,5 +1,5 @@
 # Summary
-| Component       | Responsible      | Design status   | Implementation status | Reveiw status    |
+| Component       | Responsible      | Design status   | Implementation status | Review status    |
 |:----------------|:-----------------|:----------------|:---------------------:|:-----------------|
 | if_bridge       | ozaki-r & ???    | ongoing         | ongoing               |                  |
 | if_vioif        | ozaki-r & ???    | ongoing         | ongoing               |                  |
@@ -12,6 +12,12 @@
 | amd64 MD MSI-X  | k-nakahara & ??? | ongoing         | ongoing               |                  |
 | trial MSI-X API | k-nakahara & ??? | ongoing         | ongoing               |                  |
 | MI MSI-X API    | dyoung?          | reviewing draft?| -                     | -                |
+| mii    | ?? |- | - | - |
+| bpf    | ?? |- | - | - |
+| mbuf   | ?? |- | - | - |
+| pfil_run_hooks   | ?? |- | - | - |
+| ether ioctl   | ?? |- | - | - |
+| ether_{input,output}   | ?? |- | - | - |
 
 # Detail
 ## L2 & NICs
