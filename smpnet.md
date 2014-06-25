@@ -1,5 +1,4 @@
-# L2 and NICs
-## Summary
+# Summary
 | Component       | Responsible      | Design status   | Implementation status | Reveiw status    |
 |:----------------|:-----------------|:----------------|:---------------------:|:-----------------|
 | if_bridge       | ozaki-r & ???    | ongoing         | ongoing               |                  |
@@ -7,8 +6,15 @@
 | if_wm           | ozaki-r & msaitoh | ongoing         | ongoing               |                  |
 | if_vmx          | hikaru  & k-nakahara |                 |                       |                  |
 | ifnet           | ozkai-r & ???    | ongoing         | ongoing               |                  |
+| amd64 MD MSI    | k-nakahara & ??? | ongoing         | ongoing               |                  |
+| trial MSI API   | k-nakahara & ??? | ongoing         | ongoing               |                  |
+| MI MSI API      | dyoung?          | reviewing draft?| -                     | -                |
+| amd64 MD MSI-X  | k-nakahara & ??? | ongoing         | ongoing               |                  |
+| trial MSI-X API | k-nakahara & ??? | ongoing         | ongoing               |                  |
+| MI MSI-X API    | dyoung?          | reviewing draft?| -                     | -                |
 
-## Detail
+# Detail
+## L2 & NICs
 * if_bridge
  * Make bridge_forward softint MPSAFE
 * if_vioif
@@ -20,18 +26,7 @@
 * ifnet
  * Make if_snd MPSAFE
 
-# MSI and MSI-X
-## Summary
-| Component       | Responsible      | Design status   | Implementation status | Reveiw status    |
-|:----------------|:-----------------|:----------------|:---------------------:|:-----------------|
-| amd64 MD MSI    | k-nakahara & ??? | ongoing         | ongoing               |                  |
-| trial MSI API   | k-nakahara & ??? | ongoing         | ongoing               |                  |
-| MI MSI API      | dyoung?          | reviewing draft?| -                     | -                |
-| amd64 MD MSI-X  | k-nakahara & ??? | ongoing         | ongoing               |                  |
-| trial MSI-X API | k-nakahara & ??? | ongoing         | ongoing               |                  |
-| MI MSI-X API    | dyoung?          | reviewing draft?| -                     | -                |
-
-## Detail
+## MSI and MSI-X
 * amd64 MD MSI
  * amd64 MD code to support MSI
 * trial MSI API
