@@ -5,6 +5,7 @@
 | if_bridge       | ozaki-r & ???    | ongoing         | ongoing               |                  |
 | if_vioif        | ozaki-r & ???    | ongoing         | ongoing               |                  |
 | if_wm           | ozaki-r & ???    | ongoing         | ongoing               |                  |
+| if_vmx          | hikaru  & ???    |                 |                       |                  |
 | ifnet           | ozkai-r & ???    | ongoing         | ongoing               |                  |
 
 ## Detail
@@ -13,6 +14,8 @@
 * if_vioif
  * Get rid of KERNEL_LOCK of hw intr
 * if_wm
+ * Get rid of KERNEL_LOCK of hw intr
+* if_vmx
  * Get rid of KERNEL_LOCK of hw intr
 * ifnet
  * Make if_snd MPSAFE
