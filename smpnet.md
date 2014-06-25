@@ -12,7 +12,7 @@
 | amd64 MD MSI-X  | k-nakahara & ??? | ongoing         | ongoing               |                  |
 | trial MSI-X API | k-nakahara & ??? | ongoing         | ongoing               |                  |
 | MI MSI-X API    | dyoung?          | reviewing draft?| -                     | -                |
-| mii    | ?? |- | - | - |
+| mii refactor   | msaitoh |- | - | - |
 | bpf    | ?? |- | - | - |
 | mbuf   | ?? |- | - | - |
 | pfil_run_hooks   | ?? |- | - | - |
