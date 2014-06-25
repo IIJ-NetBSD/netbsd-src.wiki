@@ -4,7 +4,7 @@
 |:----------------|:-----------------|:----------------|:---------------------:|:-----------------|
 | if_bridge       | ozaki-r & ???    | ongoing         | ongoing               |                  |
 | if_vioif        | ozaki-r & ???    | ongoing         | ongoing               |                  |
-| if_wm           | ozaki-r & ???    | ongoing         | ongoing               |                  |
+| if_wm           | ozaki-r & msaitoh | ongoing         | ongoing               |                  |
 | if_vmx          | hikaru  & k-nakahara |                 |                       |                  |
 | ifnet           | ozkai-r & ???    | ongoing         | ongoing               |                  |
 
