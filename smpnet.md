@@ -6,11 +6,11 @@
 | if_wm           | ozaki-r & msaitoh | Being reviewed | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
 | ifnet           | ozkai-r & ??    | Being reviewed | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
-| amd64 MD MSI    | k-nakahara & ?? |                 | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
-| trial MSI API   | k-nakahara & ?? |                 | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| amd64 MD MSI    | k-nakahara & ?? | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| trial MSI API   | k-nakahara & ?? | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI API      | dyoung?          | reviewing draft?|                       |                  |
-| amd64 MD MSI-X  | k-nakahara & ?? | ongoing         |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
-| trial MSI-X API | k-nakahara & ?? | ongoing         |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| amd64 MD MSI-X  | k-nakahara & ?? | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| trial MSI-X API | k-nakahara & ?? | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI-X API    | dyoung?          | reviewing draft?|  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | mii refactor   | msaitoh | |  |
 | bpf    | ?? | |  |
