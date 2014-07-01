@@ -23,6 +23,7 @@
 | pppoe   | ?? | |  |
 | opencrypt   | ?? | |  |
 | netipsec   | ?? | |  |
+| carp(maybe)   | ?? | |  |
 
 ## Detail
 ### L2 & NICs
