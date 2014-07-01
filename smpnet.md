@@ -3,9 +3,9 @@
 |:----------------|:-----------------|:----------------:|:---------------------|
 | if_bridge       | ozaki-r & ??    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | if_vioif        | ozaki-r & ??    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
-| if_wm           | ozaki-r & msaitoh | Being reviewed | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
+| if_wm           | ozaki-r & msaitoh | Under review | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
-| ifnet           | ozkai-r & ??    | Being reviewed | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
+| ifnet           | ozkai-r & ??    | Under review | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | amd64 MD MSI    | k-nakahara & ?? | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI API   | k-nakahara & ?? | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI API      | dyoung?          | reviewing draft?|  |
