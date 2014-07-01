@@ -22,11 +22,16 @@
 ## Detail
 ### L2 & NICs
 * if_bridge
+ * Use pktqueue
  * Make bridge_forward softint MPSAFE
+ * Make STP MPSAFE
 * if_vioif
  * Get rid of KERNEL_LOCK of hw intr
 * if_wm
- * Get rid of KERNEL_LOCK of hw intr
+ * Make tx/rx and hwintr MPSAFE
+ * Make callouts MPSAFE
+ * Reduce splnet
+ * Fine-grain locking
 * if_vmx
  * Get rid of KERNEL_LOCK of hw intr
 * ifnet
