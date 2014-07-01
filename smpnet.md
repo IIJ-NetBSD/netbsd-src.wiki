@@ -18,6 +18,11 @@
 | pfil_run_hooks   | ?? | |  |
 | ether ioctl   | ?? | |  |
 | ether_{input,output}   | ?? | |  |
+| vlan   | ?? | |  |
+| ppp   | ?? | |  |
+| pppoe   | ?? | |  |
+| opencrypt   | ?? | |  |
+| netipsec   | ?? | |  |
 
 ## Detail
 ### L2 & NICs
