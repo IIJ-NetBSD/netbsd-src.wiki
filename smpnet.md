@@ -26,11 +26,24 @@
 | carp(maybe)   | ?? | |  |
 
 ## Detail
-### L2 & NICs
+### L2 and some networking stuff
 * if_bridge
  * Use pktqueue
  * Make bridge_forward softint MPSAFE
  * Make STP MPSAFE
+* ifnet
+ * Make if_snd MPSAFE
+* ether_*
+* bpf
+* mbuf
+* pfil_run_hooks
+* ether ioctl
+* ether_{input,output}
+* ppp
+* pppoe
+* carp(maybe)
+
+### NICs
 * if_vioif
  * Get rid of KERNEL_LOCK of hw intr
 * if_wm
@@ -40,8 +53,7 @@
  * Fine-grain locking
 * if_vmx
  * Get rid of KERNEL_LOCK of hw intr
-* ifnet
- * Make if_snd MPSAFE
+* mii
 
 ### MSI and MSI-X
 * amd64 MD MSI
