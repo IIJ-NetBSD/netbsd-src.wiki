@@ -1,11 +1,11 @@
-# Summary
+## Summary
 | Component       | Responsible      | Status | Repository |
 |:----------------|:-----------------|:----------------:|:---------------------|
 | if_bridge       | ozaki-r & ??    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | if_vioif        | ozaki-r & ??    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | if_wm           | ozaki-r & msaitoh | Under review | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
-| ifnet           | ozkai-r & ??    | Under review | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
+| ifq             | ozkai-r & ??    | Under review | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | amd64 MD MSI    | k-nakahara & ?? | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI API   | k-nakahara & ?? | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI API      | dyoung?          | reviewing draft?|  |
@@ -19,8 +19,8 @@
 | ether ioctl   | ?? | |  |
 | ether_{input,output}   | ?? | |  |
 
-# Detail
-## L2 & NICs
+## Detail
+### L2 & NICs
 * if_bridge
  * Make bridge_forward softint MPSAFE
 * if_vioif
@@ -32,7 +32,7 @@
 * ifnet
  * Make if_snd MPSAFE
 
-## MSI and MSI-X
+### MSI and MSI-X
 * amd64 MD MSI
  * amd64 MD code to support MSI
 * trial MSI API
@@ -45,3 +45,7 @@
  * trial MSI-X API for device drivers (for operation check with if_wm and if_vmx)
 * MI MSI-X API
  * formal MSI-X API for device drivers
+
+##Not Planned
+* L3 and above
+  * rmind@ is [working on them](http://www.netbsd.org/~rmind/smpnet/)
