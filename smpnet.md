@@ -2,7 +2,7 @@
 | Component       | Responsible      | Status | Repository |
 |:----------------|:-----------------|:----------------:|:---------------------|
 | if_wm (simple MPSAFE)  | ozaki-r & msaitoh | Merged | |
-| IFQ (mutex)     | ozkai-r    | Merged | |
+| IFQ (mutex)     | ozaki-r    | Merged | |
 | if_bridge       | ozaki-r    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | if_vioif        | ozaki-r    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
