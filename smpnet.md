@@ -3,8 +3,8 @@
 |:----------------|:-----------------|:----------------:|:---------------------|
 | if_wm (simple MPSAFE)  | ozaki-r & msaitoh | Merged | |
 | IFQ (mutex)     | ozaki-r    | Merged | |
-| if_bridge       | ozaki-r    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
-| if_vioif        | ozaki-r    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
+| if_bridge       | ozaki-r    | Implementing | [mpsafe-bridge](http://git.io/gpfycQ) |
+| if_vioif        | ozaki-r    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) (old) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
 | amd64 MD MSI    | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI API   | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
