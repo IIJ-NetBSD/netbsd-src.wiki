@@ -1,29 +1,30 @@
 ## Summary
 | Component       | Responsible      | Status | Repository |
 |:----------------|:-----------------|:----------------:|:---------------------|
-| if_bridge       | ozaki-r & ??    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
-| if_vioif        | ozaki-r & ??    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
-| if_wm           | ozaki-r & msaitoh | Under review | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
+| if_wm (simple MPSAFE)  | ozaki-r & msaitoh | Merged | |
+| IFQ (mutex)     | ozkai-r    | Merged | |
+| if_bridge       | ozaki-r    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
+| if_vioif        | ozaki-r    | Implementing | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
-| ifq             | ozkai-r & ??    | Under review | [mpsafe-bridge-wm-vioif](http://git.io/kQaRSw) |
-| amd64 MD MSI    | k-nakahara & ?? | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
-| trial MSI API   | k-nakahara & ?? | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| amd64 MD MSI    | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| trial MSI API   | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI API      | dyoung?          | reviewing draft?|  |
-| amd64 MD MSI-X  | k-nakahara & ?? | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
-| trial MSI-X API | k-nakahara & ?? | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| amd64 MD MSI-X  | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| trial MSI-X API | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI-X API    | dyoung?          | reviewing draft?|  |
+| if_wm (fine-grain lock)  | |  | |
 | mii refactor   | msaitoh | |  |
-| bpf    | ?? | |  |
-| mbuf   | ?? | |  |
-| pfil_run_hooks   | ?? | |  |
-| ether ioctl   | ?? | |  |
-| ether_{input,output}   | ?? | |  |
-| vlan   | ?? | |  |
-| ppp   | ?? | |  |
-| pppoe   | ?? | |  |
-| opencrypt   | ?? | |  |
-| netipsec   | ?? | |  |
-| carp(maybe)   | ?? | |  |
+| bpf    | | |  |
+| mbuf   | | |  |
+| pfil_run_hooks   | | |  |
+| ether ioctl   | | |  |
+| ether_{input,output}   | | |  |
+| vlan   | | |  |
+| ppp   | | |  |
+| pppoe   | | |  |
+| opencrypt   | | |  |
+| netipsec   | | |  |
+| carp(maybe)   | | |  |
 
 ## Detail
 ### L2 and some networking stuff
