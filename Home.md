@@ -8,8 +8,6 @@ Currently, this service is under experimental because we are testing
 this synchronizing tool.
 (We try to keep this synchronization as stable as we can. I'm sorry if the history is rollbacked.)
 
-:warning: **The synchronization will stop for several days due to our office move** :warning:
-
 ### About branches.
 
 Currently, this system tracks maintrunk, netbsd-3, netbsd-6 and rmind-smpnet.
