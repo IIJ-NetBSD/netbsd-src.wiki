@@ -2,9 +2,11 @@
 | Component       | Responsible      | Status | Repository |
 |:----------------|:-----------------|:----------------:|:---------------------|
 | if_wm (simple MPSAFE)  | ozaki-r & msaitoh | Merged | |
-| IFQ (mutex)     | ozaki-r    | Merged | |
-| if_bridge       | ozaki-r    | Merged | |
-| if_vioif        | ozaki-r    | Merged | |
+| IFQ (mutex)     | ozaki-r | Merged | |
+| if_bridge       | ozaki-r | Merged | |
+| if_vioif        | ozaki-r | Merged | |
+| if_wm (fine-grain lock)  | ozaki-r | Under review | [wm-txrx-mutex-split](http://git.io/X2r4WQ) |
+| if.c (ifnet_list)  | ozaki-r | Under review | [ifnet-mutex](http://git.io/5u96CQ) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
 | amd64 MD MSI    | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI API   | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
@@ -12,7 +14,6 @@
 | amd64 MD MSI-X  | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI-X API | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI-X API    | dyoung?          | reviewing draft?|  |
-| if_wm (fine-grain lock)  | |  | |
 | mii refactor   | msaitoh | |  |
 | bpf    | | |  |
 | mbuf   | | |  |
