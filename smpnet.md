@@ -14,6 +14,7 @@
 | amd64 MD MSI-X  | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI-X API | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI-X API    | dyoung?          | reviewing draft?|  |
+| IRQ affinity    | k-nakahara          | Implementing | [k-nakahara-work/irq-affinity](http://git.io/FqCLuA) |
 | mii refactor   | msaitoh | |  |
 | bpf    | | |  |
 | mbuf   | | |  |
