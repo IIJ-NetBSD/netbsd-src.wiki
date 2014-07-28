@@ -35,6 +35,7 @@
  * Make STP MPSAFE
 * ifnet
  * Make if_snd MPSAFE
+ * Protect ifnet_list and other global variables
 * ether_*
 * bpf
 * mbuf
