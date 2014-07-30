@@ -7,6 +7,7 @@
 | if_vioif        | ozaki-r | Merged | |
 | if_wm (fine-grain lock)  | ozaki-r | Merged | |
 | if.c (ifnet_list)  | ozaki-r | Under review | [ifnet-mutex](http://git.io/5u96CQ) |
+| ifnet (if_addrlist)  | ozaki-r | Implementing | [ifnet-mutex](http://git.io/5u96CQ) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
 | amd64 MD MSI    | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI API   | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
