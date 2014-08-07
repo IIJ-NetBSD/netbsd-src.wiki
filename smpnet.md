@@ -6,7 +6,7 @@
 | if_bridge       | ozaki-r | Merged | |
 | if_vioif        | ozaki-r | Merged | |
 | if_wm (fine-grain lock) | ozaki-r | Merged | |
-| if.c (ifnet_list) | ozaki-r | Under review | [lock-if-global-vars](http://git.io/5M62zQ) |
+| if.c (ifnet_list) | ozaki-r | Pending | [lock-if-global-vars](http://git.io/5M62zQ) |
 | ifnet (if_addrlist) | ozaki-r | Pending | [ifnet-mutex](http://git.io/5u96CQ) |
 | bpf             | ozaki-r | Implementing | [mpsafe-bpf](http://git.io/GfGtkA) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
