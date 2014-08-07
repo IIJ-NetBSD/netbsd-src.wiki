@@ -10,10 +10,10 @@
 | ifnet (if_addrlist) | ozaki-r | Pending | [ifnet-mutex](http://git.io/5u96CQ) |
 | bpf             | ozaki-r | Implementing | [mpsafe-bpf](http://git.io/GfGtkA) |
 | if_vmx          | hikaru  & k-nakahara |                 ||
-| amd64 MD MSI    | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| x86 MD MSI    | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI API   | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI API      | dyoung?          | reviewing draft?|  |
-| amd64 MD MSI-X  | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| x86 MD MSI-X  | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI-X API | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI-X API    | dyoung?          | reviewing draft?|  |
 | IRQ affinity    | k-nakahara          | Implementing | [k-nakahara-work/irq-affinity](http://git.io/FqCLuA) |
@@ -61,14 +61,14 @@
 * mii
 
 ### MSI and MSI-X
-* amd64 MD MSI
- * amd64 MD code to support MSI
+* x86 MD MSI
+ * x86 (amd64 and i386) MD code to support MSI
 * trial MSI API
  * trial MSI API for device drivers (for operation check with if_wm and if_vmx)
 * MI MSI API
  * formal MSI API for device drivers
-* amd64 MD MSI-X
- * amd64 MD code to support MSI-X
+* x86 MD MSI-X
+ * x86 (amd64 and i386) MD code to support MSI-X
 * trial MSI-X API
  * trial MSI-X API for device drivers (for operation check with if_wm and if_vmx)
 * MI MSI-X API
