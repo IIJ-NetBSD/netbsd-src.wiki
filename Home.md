@@ -14,7 +14,7 @@ Currently, this system tracks maintrunk, netbsd-3, netbsd-6 and rmind-smpnet.
 
 # Projects
 
-## smpnet
+## [smpnet](smpnet)
 
 ## related links
 * [rmind's smpnet page](http://netbsd.org/~rmind/smpnet/)
