@@ -3,7 +3,7 @@
 # Welcome to the netbsd-src wiki!
 
 ## netbsd-src/
-This project is synchronizing with NetBSD's cvs repository once every three hours.
+This project synchronizes with NetBSD's cvs repository once every three hours.
 This service is stable so far, but still in beta; rebases of the history could happen.
 
 ### About branches.
