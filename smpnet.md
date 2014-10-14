@@ -10,7 +10,7 @@
 | if.c (ifnet_list) | ozaki-r | Pending | [lock-if-global-vars](http://git.io/5M62zQ) |
 | ifnet (if_addrlist) | ozaki-r | Pending | [ifnet-mutex](http://git.io/5u96CQ) |
 | bpf             | ozaki-r | Implementing | [mpsafe-bpf](http://git.io/GfGtkA) |
-| if_vmx          | hikaru  & k-nakahara |                 ||
+| if_vmx (multi queue) | hikaru  & k-nakahara | Implementing | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
 | x86 MD MSI    | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI API   | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI API      | dyoung?          | reviewing draft?|  |
