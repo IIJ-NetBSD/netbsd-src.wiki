@@ -6,10 +6,11 @@
 | if_bridge       | ozaki-r | Merged | |
 | if_vioif        | ozaki-r | Merged | |
 | if_wm (fine-grain lock) | ozaki-r | Merged | |
-| if_wm (multi queue) | masanobu |   | |
-| if.c (ifnet_list) | ozaki-r | Pending | [lock-if-global-vars](http://git.io/5M62zQ) |
+| if.c (ifnet_list) | ozaki-r | Implementing | [psz-ifnet](http://git.io/grvvnQ) |
+| psz bridge | ozaki-r | Under review | [psz-bridge](http://git.io/nE6bTw) |
+| softint intr (vioif) | ozaki-r | Under review | [softint-intr](http://git.io/dfzdQQ) |
 | ifnet (if_addrlist) | ozaki-r | Pending | [ifnet-mutex](http://git.io/5u96CQ) |
-| bpf             | ozaki-r | Implementing | [mpsafe-bpf](http://git.io/GfGtkA) |
+| bpf             | ozaki-r | Pending | [mpsafe-bpf](http://git.io/GfGtkA) |
 | if_vmx (multi queue) | hikaru  & k-nakahara | Implementing | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
 | x86 MD MSI    | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | trial MSI API   | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
@@ -18,6 +19,7 @@
 | trial MSI-X API | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
 | MI MSI-X API    | dyoung?          | reviewing draft?|  |
 | IRQ affinity    | k-nakahara          | Implementing | [k-nakahara-work/irq-affinity](http://git.io/FqCLuA) |
+| if_wm (multi queue) | masanobu |   | |
 | mii refactor   | msaitoh | |  |
 | mbuf   | | |  |
 | pfil_run_hooks   | | |  |
