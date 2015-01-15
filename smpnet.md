@@ -10,16 +10,19 @@
 | psz bridge | ozaki-r | Merged | |
 | softint intr (vioif) | ozaki-r | Merged | |
 | ifnet (if_addrlist) | ozaki-r | Pending | [ifnet-mutex](http://git.io/5u96CQ) |
+| ifnet (Tx multi queue interface) | knakahara | Prototyping | [k-nakahara-msi-msix-proto2-test-wm](http://git.io/MxFDzw) |
 | bpf             | ozaki-r | Pending | [mpsafe-bpf](http://git.io/GfGtkA) |
-| if_vmx (multi queue) | hikaru  & k-nakahara | Implementing | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
-| x86 MD MSI    | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
-| trial MSI API   | k-nakahara | Implementing | [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| if_vmx (Tx multi queue) | hikaru | Implementing | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
+| if_vmx (Rx multi queue) | hikaru | Implemented | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
+| x86 MD MSI    | knakahara | Implementing | [k-nakahara-msi-msix-proto2](http://git.io/ns-uMA) |
+| trial MSI API   | knakahara | Implementing | [k-nakahara-msi-msix-proto2](http://git.io/ns-uMA) |
 | MI MSI API      | dyoung?          | reviewing draft?|  |
-| x86 MD MSI-X  | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
-| trial MSI-X API | k-nakahara | Implementing |  [k-nakahara-msi-msix-proto](http://git.io/YExFkg) |
+| x86 MD MSI-X  | knakahara | Implementing |  [k-nakahara-msi-msix-proto2](http://git.io/ns-uMA) |
+| trial MSI-X API | knakahara | Implementing |  [k-nakahara-msi-msix-proto2](http://git.io/ns-uMA) |
 | MI MSI-X API    | dyoung?          | reviewing draft?|  |
-| IRQ affinity    | k-nakahara          | Implementing | [k-nakahara-work/irq-affinity](http://git.io/FqCLuA) |
-| if_wm (multi queue) | masanobu |   | |
+| IRQ affinity    | knakahara          | Implemented | [rfc/irq-affinity3](http://git.io/a-8Maw) |
+| if_wm (Tx multi queue) | msaitoh & knakahara | Implemented | [k-nakahara-msi-msix-proto2-test-wm](http://git.io/MxFDzw) |
+| if_wm (Rx multi queue) | msaitoh & knakahara | Implemented | [k-nakahara-msi-msix-proto2-test-wm](http://git.io/MxFDzw) |
 | mii refactor   | msaitoh | |  |
 | mbuf   | | |  |
 | pfil_run_hooks   | | |  |
