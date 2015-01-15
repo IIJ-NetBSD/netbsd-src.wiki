@@ -12,7 +12,7 @@
 | ifnet (if_addrlist) | ozaki-r | Pending | [ifnet-mutex](http://git.io/5u96CQ) |
 | ifnet (Tx multi queue interface) | knakahara | Implementing | [k-nakahara-msi-msix-proto2-test-wm](http://git.io/MxFDzw) |
 | bpf             | ozaki-r | Pending | [mpsafe-bpf](http://git.io/GfGtkA) |
-| if_vmx (Tx multi queue) | hikaru | Pending | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
+| if_vmx (Tx multi queue) | hikaru & knakahara | Pending | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
 | if_vmx (Rx multi queue) | hikaru | Implemented | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
 | x86 MD MSI    | knakahara | Implementing | [k-nakahara-msi-msix-proto2](http://git.io/ns-uMA) |
 | trial MSI API   | knakahara | Implementing | [k-nakahara-msi-msix-proto2](http://git.io/ns-uMA) |
