@@ -44,6 +44,7 @@
 * ifnet
  * Make if_snd MPSAFE
  * Protect ifnet_list and other global variables
+ * Tx multi queue interface for device drivers
 * ether_*
 * bpf
 * mbuf
