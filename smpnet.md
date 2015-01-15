@@ -41,8 +41,9 @@
  * Use pktqueue
  * Make bridge_forward softint MPSAFE
  * Make STP MPSAFE
+ * Use pserialize
 * ifnet
- * Make if_snd MPSAFE
+ * Make if_snd MPSAFE using pserialize
  * Protect ifnet_list and other global variables
  * Tx multi queue interface for device drivers
 * ether_*
@@ -58,6 +59,7 @@
 ### NICs
 * if_vioif
  * Get rid of KERNEL_LOCK of hw intr
+ * softint-based interrupt
 * if_wm
  * Make tx/rx and hwintr MPSAFE
  * Make callouts MPSAFE
@@ -81,6 +83,6 @@
 * MI MSI-X API
  * formal MSI-X API for device drivers
 
-##Not Planned
+##Future work
 * L3 and above
   * rmind@ is [working on them](http://www.netbsd.org/~rmind/smpnet/)
