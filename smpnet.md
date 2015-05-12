@@ -63,6 +63,8 @@
 * if_vioif
  * Get rid of KERNEL_LOCK of hw intr
  * softint-based interrupt
+ * MSI-X support
+ * Multiqueue support
 * if_wm
  * Make tx/rx and hwintr MPSAFE
  * Make callouts MPSAFE
