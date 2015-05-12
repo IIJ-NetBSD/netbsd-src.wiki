@@ -86,7 +86,12 @@
 * MI MSI-X API
  * formal MSI-X API for device drivers
 
-##IP forwarding
+##L3 and above
+* IP forwarding
+* Routing table
+* gif
+* pfil
+* netipsec / opencrypto
 
 ##See also
 * http://www.netbsd.org/~rmind/smpnet/
