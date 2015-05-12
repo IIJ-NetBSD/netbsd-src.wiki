@@ -8,7 +8,7 @@
 | if_wm (fine-grain lock) | ozaki-r | Merged | |
 | psz bridge | ozaki-r | Merged | |
 | softint intr (vioif) | ozaki-r | Merged | |
-| MSI-X support for virtio | ozaki-r | Implemented | [ozaki-r//virtio-msix](http://git.io/vUujZ) |
+| MSI-X support for virtio | ozaki-r | Implemented | [ozaki-r/virtio-msix](http://git.io/vUujZ) |
 | ifnet (Tx multi queue interface) | knakahara | Implementing | [k-nakahara-work/if_wm-bridge-measurement](http://git.io/veNGo) |
 | if_vmx (Tx multi queue) | hikaru & knakahara | Pending | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
 | if_vmx (Rx multi queue) | hikaru | Implemented | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
