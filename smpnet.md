@@ -86,6 +86,9 @@
 * MI MSI-X API
  * formal MSI-X API for device drivers
 
-##Future work
-* L3 and above
-  * rmind@ is [working on them](http://www.netbsd.org/~rmind/smpnet/)
+##IP forwarding
+
+##See also
+* http://www.netbsd.org/~rmind/smpnet/
+* http://www.netbsd.org/~matt/smpnet.html
+* http://wiki.netbsd.org/projects/project/smp_networking/
