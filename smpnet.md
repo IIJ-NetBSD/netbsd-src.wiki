@@ -21,9 +21,9 @@
 | IRQ affinity    | knakahara          | Implemented | [k-nakahara-work/irq-affinity](http://git.io/FqCLuA) |
 | if_wm (Tx multi queue) | msaitoh & knakahara | Implemented | [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
 | if_wm (Rx multi queue) | msaitoh & knakahara | Implemented | [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
-| if.c (ifnet_list) | ozaki-r | Pending | [psz-ifnet](http://git.io/grvvnQ) |
-| ifnet (if_addrlist) | ozaki-r | Pending | [ifnet-mutex](http://git.io/5u96CQ) |
-| bpf             | ozaki-r | Pending | [mpsafe-bpf](http://git.io/GfGtkA) |
+| if.c (ifnet_list) | ozaki-r | Suspended | [psz-ifnet](http://git.io/grvvnQ) |
+| ifnet (if_addrlist) | ozaki-r | Suspended | [ifnet-mutex](http://git.io/5u96CQ) |
+| bpf             | ozaki-r | Suspended | [mpsafe-bpf](http://git.io/GfGtkA) |
 | Multiqueue support for vioif | ozaki-r | | |
 | Refactoring mii | msaitoh | |  |
 | Refactoring routing table | ozaki-r | |  |
