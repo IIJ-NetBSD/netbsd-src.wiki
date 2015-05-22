@@ -12,12 +12,9 @@
 | ifnet (Tx multi queue interface) | knakahara | Implementing | [k-nakahara-work/if_wm-bridge-measurement](http://git.io/veNGo) |
 | if_vmx (Tx multi queue) | hikaru & knakahara | Pending | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
 | if_vmx (Rx multi queue) | hikaru | Implemented | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
-| x86 MD MSI    | knakahara | Implementing | [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
-| trial MSI API   | knakahara | Implementing | [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
-| MI MSI API      | dyoung?          | reviewing draft?|  |
-| x86 MD MSI-X  | knakahara | Implementing |  [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
-| trial MSI-X API | knakahara | Implementing |  [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
-| MI MSI-X API    | dyoung?          | reviewing draft?|  |
+| x86 MD MSI/MSI-X (without unified alloc API) | knakahara | Merged | |
+| x86 MD MSI/MSI-X (unified alloc API) | knakahara | Redesigning | |
+| MI MSI/MSI-X API      | dyoung?          | reviewing draft?|  |
 | IRQ affinity    | knakahara          | Implemented | [k-nakahara-work/irq-affinity](http://git.io/FqCLuA) |
 | if_wm (Tx multi queue) | msaitoh & knakahara | Implemented | [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
 | if_wm (Rx multi queue) | msaitoh & knakahara | Implemented | [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
@@ -75,18 +72,12 @@
 * mii
 
 ### MSI and MSI-X
-* x86 MD MSI
+* x86 MD MSI and MSI-X
  * x86 (amd64 and i386) MD code to support MSI
-* trial MSI API
- * trial MSI API for device drivers (for operation check with if_wm and if_vmx)
-* MI MSI API
- * formal MSI API for device drivers
-* x86 MD MSI-X
- * x86 (amd64 and i386) MD code to support MSI-X
-* trial MSI-X API
- * trial MSI-X API for device drivers (for operation check with if_wm and if_vmx)
-* MI MSI-X API
- * formal MSI-X API for device drivers
+ * unify establish, disestablish, and release APIs for INTx, MSI, and MSI-X
+ * unify alloc API for INTx, MSI, and MSI-X
+* MI MSI/MSI-X API
+ * formal MSI/MSI-X API for device drivers
 
 ##L3 and above
 * IP forwarding
