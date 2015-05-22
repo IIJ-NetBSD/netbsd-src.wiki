@@ -71,9 +71,9 @@
  * Get rid of KERNEL_LOCK of hw intr
 * mii
 
-### MSI and MSI-X
-* x86 MD MSI and MSI-X
- * x86 (amd64 and i386) MD code to support MSI
+### MSI/MSI-X
+* x86 MD MSI/MSI-X
+ * x86 (amd64 and i386) MD code to support MSI/MSI-X
  * unify establish, disestablish, and release APIs for INTx, MSI, and MSI-X
  * unify alloc API for INTx, MSI, and MSI-X
 * MI MSI/MSI-X API
