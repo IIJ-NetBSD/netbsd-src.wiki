@@ -8,13 +8,12 @@
 | if_wm (fine-grain lock) | ozaki-r | Merged | |
 | psz bridge | ozaki-r | Merged | |
 | softint intr (vioif) | ozaki-r | Merged | |
+| x86 MD MSI/MSI-X (without unified alloc API) | knakahara | Merged | |
 | MSI-X support for virtio | ozaki-r | Implemented | [ozaki-r/virtio-msix](http://git.io/vUujZ) |
 | ifnet (Tx multi queue interface) | knakahara | Implementing | [k-nakahara-work/if_wm-bridge-measurement](http://git.io/veNGo) |
 | if_vmx (Tx multi queue) | hikaru & knakahara | Pending | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
 | if_vmx (Rx multi queue) | hikaru | Implemented | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
-| x86 MD MSI/MSI-X (without unified alloc API) | knakahara | Merged | |
 | x86 MD MSI/MSI-X (unified alloc API) | knakahara | Redesigning | |
-| MI MSI/MSI-X API      | dyoung?          | reviewing draft?|  |
 | IRQ affinity    | knakahara          | Implemented | [k-nakahara-work/irq-affinity](http://git.io/FqCLuA) |
 | if_wm (Tx multi queue) | msaitoh & knakahara | Implemented | [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
 | if_wm (Rx multi queue) | msaitoh & knakahara | Implemented | [k-nakahara-msi-msix-proto3](http://git.io/veNGQ) |
