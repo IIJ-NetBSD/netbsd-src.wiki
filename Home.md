@@ -5,7 +5,7 @@
 ## netbsd-src/
 The aim of this project is to provide a git mirror of NetBSD src repository
 which includes not only main trunk but also branches.
-This repository is synchronized with NetBSD's cvs repository once every three hours.
+This repository is synchronized with NetBSD's cvs repository once every couple of hours.
 This service is stable so far, but still in beta; rebases of the history could happen.
 
 ### About branches.
