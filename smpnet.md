@@ -3,12 +3,13 @@
 |:----------------|:-----------------|:-----------------|
 | if_vmx (Tx multi queue) | Pending | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
 | if_vmx (Rx multi queue) | Implemented | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
-| if_wm (advanced Tx multi queue) | Implementing | |
 | ifnet | Ongoing | |
 | ifnet (if_addrlist) | Suspended | [ifnet-mutex](http://git.io/5u96CQ) |
 | Routing table | Ongoing |  |
 | bpf             | Suspended | [mpsafe-bpf](http://git.io/GfGtkA) |
+| gif | Ongoing | |
 | Multiqueue support for vioif | | |
+| if_wm (advanced Tx multi queue) | | |
 | Refactoring mii |  |  |
 | vlan   | | |
 | mbuf   | | |
