@@ -1,91 +1,55 @@
-## Summary
-| Component       | Responsible      | Status | Repository |
-|:----------------|:-----------------|:----------------:|:---------------------|
-| if_wm (simple MPSAFE)  | ozaki-r & msaitoh | Merged | |
-| IFQ (mutex)     | ozaki-r | Merged | |
-| if_bridge       | ozaki-r | Merged | |
-| if_vioif        | ozaki-r | Merged | |
-| if_wm (fine-grain lock) | ozaki-r | Merged | |
-| psz bridge | ozaki-r | Merged | |
-| softint intr (vioif) | ozaki-r | Merged | |
-| x86 MD MSI/MSI-X (without unified alloc API) | knakahara | Merged | |
-| MSI-X support for virtio | ozaki-r | Merged | |
-| ifnet (Tx multi queue interface) | knakahara | Merged | |
-| if_vmx (Tx multi queue) | hikaru & knakahara | Pending | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
-| if_vmx (Rx multi queue) | hikaru | Implemented | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
-| x86 MD MSI/MSI-X (unified alloc API) | knakahara | Merged | |
-| IRQ affinity    | knakahara          | Merged | |
-| if_wm (basic Tx multi queue) | msaitoh & knakahara | Merged | |
-| if_wm (advanced Tx multi queue) | msaitoh & knakahara | Implementing | |
-| if_wm (Rx multi queue) | msaitoh & knakahara | Merged | |
-| if.c (ifnet_list) | ozaki-r | Merged | |
-| ifnet | ozaki-r | Ongoing | |
-| ifnet (if_addrlist) | ozaki-r | Suspended | [ifnet-mutex](http://git.io/5u96CQ) |
-| Routing table | ozaki-r | Ongoing |  |
-| bpf             | ozaki-r | Suspended | [mpsafe-bpf](http://git.io/GfGtkA) |
-| Multiqueue support for vioif | ozaki-r | | |
-| Refactoring mii | msaitoh | |  |
-| vlan   | | |  |
-| mbuf   | | |  |
-| pfil_run_hooks   | | |  |
-| ether ioctl   | | |  |
-| ether_{input,output}   | | |  |
-| ppp   | | |  |
-| pppoe   | | |  |
-| opencrypt   | | |  |
-| netipsec   | | |  |
-| carp(maybe)   | | |  |
+## Ongoing and remaining tasks
+| Component       | Status | Memo |
+|:----------------|:-----------------|:-----------------|
+| if_vmx (Tx multi queue) | Pending | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
+| if_vmx (Rx multi queue) | Implemented | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
+| if_wm (advanced Tx multi queue) | Implementing | |
+| ifnet | Ongoing | |
+| ifnet (if_addrlist) | Suspended | [ifnet-mutex](http://git.io/5u96CQ) |
+| Routing table | Ongoing |  |
+| bpf             | Suspended | [mpsafe-bpf](http://git.io/GfGtkA) |
+| Multiqueue support for vioif | | |
+| Refactoring mii |  |  |
+| vlan   | | |
+| mbuf   | | |
+| pfil_run_hooks   | | |
+| ether ioctl   | | |
+| ether_{input,output}   | | |
+| pppoe   | | |
+| opencrypt   | | |
+| netipsec   | | |
 
-## Detail
-### L2 and some networking stuff
-* if_bridge
- * Use pktqueue
- * Make bridge_forward softint MPSAFE
- * Make STP MPSAFE
- * Use pserialize
-* ifnet
- * Make if_snd MPSAFE using pserialize
- * Protect ifnet_list and other global variables
- * Tx multi queue interface for device drivers
-* ether_*
-* bpf
-* mbuf
-* pfil_run_hooks
-* ether ioctl
-* ether_{input,output}
-* ppp
-* pppoe
-* carp(maybe)
-
-### NICs
-* if_vioif
- * Get rid of KERNEL_LOCK of hw intr
- * softint-based interrupt
- * MSI-X support
- * Multiqueue support
-* if_wm
- * Make tx/rx and hwintr MPSAFE
- * Make callouts MPSAFE
- * Reduce splnet
- * Fine-grain locking
-* if_vmx
- * Get rid of KERNEL_LOCK of hw intr
-* mii
-
-### MSI/MSI-X
+## Finished tasks
 * x86 MD MSI/MSI-X
  * x86 (amd64 and i386) MD code to support MSI/MSI-X
- * unify establish, disestablish, and release APIs for INTx, MSI, and MSI-X
- * unify alloc API for INTx, MSI, and MSI-X
+ * Unify establish, disestablish, and release APIs for INTx, MSI, and MSI-X
+ * Unify alloc API for INTx, MSI, and MSI-X
 * MI MSI/MSI-X API
- * formal MSI/MSI-X API for device drivers
-
-##L3 and some other components
-* IP forwarding
+ * Formal MSI/MSI-X API for device drivers
+* Interrupt affinity
+  * Support in amd64/i386
+* if_bridge
+  * MP-safe now
+  * Forward frames in parallel by default
+* if_wm
+  * Use MSI/MSI-X
+  * MP-safe now
+  * Utilize hardware TX/RX multi-queues
+  * Run in parallel between hardware queues if NET_MPSAFE enabled
+* Interface (ifnet)
+  * MP-safe IFQ (if_snd) by mutex
+  * MP-safe ifnet_list by psz and psref
+  * TX multi-queue API for device drivers
+  * softint-based if_input
+    * Any RX processing above if_input run in softint
+* if_vioif
+  * Use MSI-X
+  * MP-safe by mutex
+  * Run TX/RX processing in parallel if NET_MPSAFE enabled
 * Routing table
-* gif
-* pfil
-* netipsec / opencrypto
+  * Separate L2 next-hop caches from the routing table
+* Next-hop caches (ARP/NDP)
+  * MP-safe cache operation
 
 ##See also
 * http://www.netbsd.org/~rmind/smpnet/
