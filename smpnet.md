@@ -80,7 +80,7 @@
 * MI MSI/MSI-X API
  * formal MSI/MSI-X API for device drivers
 
-##L3 and above
+##L3 and some other components
 * IP forwarding
 * Routing table
 * gif
