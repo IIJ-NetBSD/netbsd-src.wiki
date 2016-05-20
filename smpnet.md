@@ -9,7 +9,7 @@
 | psz bridge | ozaki-r | Merged | |
 | softint intr (vioif) | ozaki-r | Merged | |
 | x86 MD MSI/MSI-X (without unified alloc API) | knakahara | Merged | |
-| MSI-X support for virtio | ozaki-r | Implemented | [ozaki-r/virtio-msix](http://git.io/vUujZ) |
+| MSI-X support for virtio | ozaki-r | Merged | |
 | ifnet (Tx multi queue interface) | knakahara | Merged | |
 | if_vmx (Tx multi queue) | hikaru & knakahara | Pending | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
 | if_vmx (Rx multi queue) | hikaru | Implemented | [k-nakahara-msi-msix-proto2-test-vmx] (http://git.io/m_jfmw) |
@@ -18,12 +18,13 @@
 | if_wm (basic Tx multi queue) | msaitoh & knakahara | Merged | |
 | if_wm (advanced Tx multi queue) | msaitoh & knakahara | Implementing | |
 | if_wm (Rx multi queue) | msaitoh & knakahara | Merged | |
-| if.c (ifnet_list) | ozaki-r | Suspended | [psz-ifnet](http://git.io/grvvnQ) |
+| if.c (ifnet_list) | ozaki-r | Merged | |
+| ifnet | ozaki-r | Ongoing | |
 | ifnet (if_addrlist) | ozaki-r | Suspended | [ifnet-mutex](http://git.io/5u96CQ) |
+| Routing table | ozaki-r | Ongoing |  |
 | bpf             | ozaki-r | Suspended | [mpsafe-bpf](http://git.io/GfGtkA) |
 | Multiqueue support for vioif | ozaki-r | | |
 | Refactoring mii | msaitoh | |  |
-| Refactoring routing table | ozaki-r | |  |
 | vlan   | | |  |
 | mbuf   | | |  |
 | pfil_run_hooks   | | |  |
